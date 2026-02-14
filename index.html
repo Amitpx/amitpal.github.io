@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amit Pal | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #f1f5f9;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: #020617;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: #e2e8f0;
+      margin-left: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 60px 50px;
+    }
+
+    .hero {
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #94a3b8;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      background: #38bdf8;
+      border: none;
+      color: #020617;
+      cursor: pointer;
+      border-radius: 5px;
+      font-weight: 600;
+    }
+
+    .card {
+      background: #020617;
+      padding: 25px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #1e293b;
+      padding: 8px 12px;
+      margin: 5px;
+      border-radius: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Amit Pal</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Hello, I'm Amit Pal</h2>
+  <p>B.Tech Student & Front-End Developer</p>
+  <button class="btn" onclick="scrollToSection('contact')">Contact Me</button>
+</section>
+
+<section id="about">
+  <div class="card">
+    <h2>About Me</h2>
+    <p>
+      I am a B.Tech student passionate about web development and building
+      interactive user interfaces. I enjoy working with HTML, CSS and
+      JavaScript to create clean and responsive websites.
+    </p>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="card">
+    <h3>Bachelor of Technology (2024–2028)</h3>
+    <p>KIET Group Of Institutions, Ghaziabad</p>
+    <p>Current Aggregate: 7.4 CGPA</p>
+  </div>
+
+  <div class="card">
+    <h3>Senior Secondary (2022–2023)</h3>
+    <p>Harmilap Mission School, Kanpur</p>
+    <p>Percentage: 75.40%</p>
+  </div>
+
+  <div class="card">
+    <h3>Matriculation (2020–2021)</h3>
+    <p>Harmilap Mission School, Kanpur</p>
+    <p>Percentage: 86.66%</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Technical Skills</h2>
+  <div class="card skills">
+    <span>C</span>
+    <span>HTML5</span>
+    <span>Java</span>
+    <span>CSS3</span>
+    <span>JavaScript</span>
+    <span>Git</span>
+    <span>GitHub</span>
+    <span>VS Code</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="card">
+    <h3>FoodieStamp</h3>
+    <p>
+      A recipe website built using HTML5, CSS3 and JavaScript where users
+      can explore delicious recipes from around the world.
+    </p>
+    <a href="https://github.com/kietmcaproject/MiniProjectI_K24MCA18P_2024-25/tree/main/1B/GB-14" target="_blank">
+      <button class="btn">View Project</button>
+    </a>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>📍 Ghaziabad, Uttar Pradesh</p>
+    <p>📞 +91-9305474865</p>
+    <p>✉ pal126283@gmail.com</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Amit Pal | Portfolio</p>
+</footer>
+
+<script>
+  function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
